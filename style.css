@@ -1,5 +1,5 @@
-
 /* IMTHC — ACID INTERNET REDESIGN */
+
 :root {
   --paper: #11110F;
   --white: #1B1A17;
@@ -92,6 +92,7 @@ body {
   border: 0;
   color: var(--lime);
   font-size: 25px;
+  cursor: pointer;
 }
 
 /* MAIN LAYOUT */
@@ -145,14 +146,13 @@ body {
 
 .hero-art {
   min-height: 260px;
-  background:
-    linear-gradient(
-      135deg,
-      var(--burgundy) 0 38%,
-      var(--lime) 38% 57%,
-      var(--orange) 57% 77%,
-      var(--red) 77%
-    );
+  background: linear-gradient(
+    135deg,
+    var(--burgundy) 0 38%,
+    var(--lime) 38% 57%,
+    var(--orange) 57% 77%,
+    var(--red) 77%
+  );
   padding: 22px;
   color: #fff;
   display: flex;
@@ -455,7 +455,8 @@ body {
 
 /* MOBILE */
 
-@media(max-width:680px) {
+@media (max-width: 680px) {
+
   .topbar {
     padding: 17px 18px;
     gap: 7px;
