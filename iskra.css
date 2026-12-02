@@ -1,0 +1,313 @@
+/* ISKRA — EDITORIAL POETRY ARCHIVE */
+
+:root {
+  --black: #11110F;
+  --panel: #1B1A17;
+  --paper: #F2EDE5;
+  --muted: #A29C91;
+  --lime: #B6FF00;
+  --orange: #FF6A00;
+  --burgundy: #570D29;
+  --line: #39332F;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--black);
+  color: var(--paper);
+  font-family: "DM Sans", Arial, sans-serif;
+  line-height: 1.7;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+::selection {
+  background: var(--lime);
+  color: var(--black);
+}
+
+/* HEADER */
+
+.iskra-header {
+  border-bottom: 1px solid var(--line);
+  padding: 22px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.iskra-logo {
+  color: var(--lime);
+  font-size: 27px;
+  font-weight: 900;
+  letter-spacing: -1.5px;
+}
+
+.iskra-back {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.iskra-back:hover {
+  color: var(--lime);
+}
+
+/* MAIN */
+
+.iskra-container {
+  width: min(900px, 88%);
+  margin: 0 auto;
+}
+
+.iskra-hero {
+  padding: 100px 0 65px;
+  border-bottom: 3px solid var(--burgundy);
+}
+
+.iskra-label,
+.iskra-date,
+.iskra-category,
+.iskra-number {
+  font-family: "Space Mono", monospace;
+  font-size: 11px;
+  letter-spacing: .12em;
+  color: var(--lime);
+  text-transform: uppercase;
+}
+
+.iskra-hero h1 {
+  font-size: clamp(58px, 11vw, 112px);
+  line-height: .9;
+  letter-spacing: -7px;
+  margin: 25px 0;
+  font-weight: 900;
+}
+
+.iskra-hero p {
+  color: var(--muted);
+  max-width: 440px;
+  font-size: 17px;
+}
+
+.iskra-mark {
+  color: var(--orange);
+}
+
+/* ARCHIVE */
+
+.archive-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin: 55px 0 20px;
+}
+
+.archive-heading h2 {
+  font-size: 15px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+.archive-count {
+  color: var(--muted);
+  font-family: "Space Mono", monospace;
+  font-size: 11px;
+}
+
+.poem-card {
+  display: block;
+  padding: 27px 22px;
+  margin-bottom: 13px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  transition: border-color .2s, transform .2s;
+}
+
+.poem-card:hover {
+  border-color: var(--lime);
+  transform: translateX(4px);
+}
+
+.poem-card-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 18px;
+}
+
+.poem-card h3 {
+  font-size: clamp(23px, 4vw, 34px);
+  line-height: 1.15;
+  letter-spacing: -1px;
+  margin: 0 0 10px;
+}
+
+.poem-card p {
+  color: var(--muted);
+  margin: 0;
+  font-size: 14px;
+}
+
+.poem-card .read-link {
+  display: inline-block;
+  color: var(--lime);
+  font-family: "Space Mono", monospace;
+  font-size: 11px;
+  margin-top: 22px;
+}
+
+.poem-card:hover .read-link {
+  color: var(--orange);
+}
+
+/* CATEGORIES */
+
+.category-section {
+  margin: 65px 0;
+  padding: 30px 0;
+  border-top: 1px solid var(--line);
+}
+
+.category-section h2 {
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: .1em;
+}
+
+.category-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.category-list span {
+  border: 1px solid var(--burgundy);
+  padding: 9px 14px;
+  color: var(--paper);
+  font-family: "Space Mono", monospace;
+  font-size: 11px;
+}
+
+/* INDIVIDUAL POEM */
+
+.poem-page {
+  max-width: 720px;
+  width: 88%;
+  margin: 0 auto;
+  padding: 80px 0 100px;
+}
+
+.poem-page h1 {
+  font-size: clamp(40px, 8vw, 76px);
+  line-height: 1;
+  letter-spacing: -3px;
+  margin: 25px 0;
+}
+
+.poem-meta {
+  color: var(--muted);
+  font-family: "Space Mono", monospace;
+  font-size: 11px;
+  border-bottom: 2px solid var(--burgundy);
+  padding-bottom: 24px;
+}
+
+.poem-content {
+  margin-top: 50px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(19px, 3vw, 23px);
+  line-height: 2;
+  white-space: pre-line;
+}
+
+.poem-content p {
+  margin-bottom: 35px;
+}
+
+.poem-end {
+  color: var(--lime);
+  margin-top: 50px;
+  font-size: 13px;
+  font-family: "Space Mono", monospace;
+}
+
+.back-archive {
+  display: inline-block;
+  margin-top: 55px;
+  color: var(--orange);
+  font-family: "Space Mono", monospace;
+  font-size: 12px;
+}
+
+.back-archive:hover {
+  color: var(--lime);
+}
+
+/* FOOTER */
+
+.iskra-footer {
+  padding: 30px 7%;
+  border-top: 1px solid var(--line);
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
+  color: var(--muted);
+  font-family: "Space Mono", monospace;
+  font-size: 10px;
+}
+
+.iskra-footer strong {
+  color: var(--lime);
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .iskra-header {
+    padding: 18px 6%;
+  }
+
+  .iskra-container {
+    width: 88%;
+  }
+
+  .iskra-hero {
+    padding: 75px 0 45px;
+  }
+
+  .iskra-hero h1 {
+    letter-spacing: -4px;
+  }
+
+  .poem-card {
+    padding: 22px 17px;
+  }
+
+  .poem-card-top {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .poem-page {
+    padding-top: 55px;
+  }
+
+  .iskra-footer {
+    flex-direction: column;
+  }
+}
