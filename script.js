@@ -1,1 +1,30 @@
-const toggle=document.querySelector(".menu-toggle");const nav=document.querySelector("#nav");toggle.addEventListener("click",()=>{const open=nav.classList.toggle("open");toggle.setAttribute("aria-expanded",String(open));});document.querySelectorAll("[data-placeholder]").forEach(link=>link.addEventListener("click",e=>{if(link.getAttribute("href")==="#"){e.preventDefault();alert("This is a placeholder link. Add your own URL in index.html.");}}));
+// IMTHC — INTERACTIONS
+
+const menuButton = document.querySelector(".menu-toggle");
+const navigation = document.querySelector(".nav");
+
+// Mobile navigation
+if (menuButton && navigation) {
+  menuButton.addEventListener("click", () => {
+    const isOpen = navigation.classList.toggle("open");
+
+    menuButton.setAttribute("aria-expanded", isOpen);
+    menuButton.textContent = isOpen ? "✕" : "☰";
+  });
+
+  navigation.querySelectorAll("a").forEach(link => {
+    link.addEventListener("click", () => {
+      navigation.classList.remove("open");
+      menuButton.setAttribute("aria-expanded", "false");
+      menuButton.textContent = "☰";
+    });
+  });
+}
+
+// Placeholder links
+document.querySelectorAll("[data-placeholder]").forEach(link => {
+  link.addEventListener("click", event => {
+    event.preventDefault();
+    alert("This link hasn't been connected yet. Coming soon!");
+  });
+});
